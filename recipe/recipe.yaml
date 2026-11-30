@@ -13,7 +13,7 @@ source:
   sha256: bd3caade60dcad54043165ce457122e8178927ca43269ead5894b3841d20c3fb
 
 build:
-  number: 1
+  number: 2
   skip: win
   script: |
     export CXXFLAGS="${CXXFLAGS} -D_LIBCPP_DISABLE_AVAILABILITY"  # [osx]
